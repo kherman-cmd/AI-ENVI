@@ -1,2 +1,5 @@
-# AI-ENVI
-Construction and analysis of ten thousand AI/environmental technologies filed at the USPTO.
+# KSH Python Files
+
+- [AI-ENVI-citation-analysis.py](./AI-ENVI-citation-analysis.py)
+- [AI-ENVI-classification.py](./AI-ENVI-classification.py)
+- [novelty_generality_disruptivness_Herman.py](./novelty_generality_disruptivness_Herman.py)
